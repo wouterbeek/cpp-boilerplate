@@ -1,4 +1,4 @@
-﻿cmake_minimum_required(VERSION 4.3.2)
+﻿cmake_minimum_required(VERSION 4.3.4)
 project(cpp-boilerplate
   DESCRIPTION "A very simple boilerplate for cross-OS C++ compilation with dependency management."
   HOMEPAGE_URL https://github.com/wouterbeek/cpp-boilerplate

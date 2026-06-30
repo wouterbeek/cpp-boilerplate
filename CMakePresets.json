@@ -3,11 +3,14 @@
   "cmakeMinimumRequired": {
     "major": 4,
     "minor": 3,
-    "patch": 2
+    "patch": 4
   },
   "configurePresets": [
     {
       "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+      },
       "hidden": true,
       "installDir": "${sourceDir}/install/${presetName}",
       "name": "base",
